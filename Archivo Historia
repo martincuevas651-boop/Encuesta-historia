@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta de Historia Universal</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 40px;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #1a237e;
+    }
+    h2 {
+      border-bottom: 2px solid #1a237e;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    label {
+      display: block;
+      margin: 8px 0;
+    }
+    input[type="text"], select, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-top: 4px;
+    }
+    input[type="radio"] {
+      margin-right: 6px;
+    }
+    button {
+      background-color: #1a237e;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      display: block;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #283593;
+    }
+    .confirmation {
+      display: none;
+      background-color: #e8f5e9;
+      border: 1px solid #81c784;
+      color: #2e7d32;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Encuesta de Historia Universal</h1>
+    <p><strong>Objetivo:</strong> Conocer cuánto saben los estudiantes sobre tres grandes procesos históricos: la Revolución Industrial, el Imperialismo y la Primera Guerra Mundial.</p>
+
+    <form id="encuestaForm">
+      <h2>Datos generales</h2>
+      <label>Nombre (opcional): <input type="text" name="nombre"></label>
+      <label>Curso: <input type="text" name="curso"></label>
+
+      <h2>I. Revolución Industrial</h2>
+      <label><strong>1.</strong> ¿En qué país comenzó la Revolución Industrial?</label>
+      <label><input type="radio" name="q1" value="Francia"> Francia</label>
+      <label><input type="radio" name="q1" value="Alemania"> Alemania</label>
+      <label><input type="radio" name="q1" value="Inglaterra"> Inglaterra</label>
+      <label><input type="radio" name="q1" value="Estados Unidos"> Estados Unidos</label>
+
+      <label><strong>2.</strong> ¿Cuál fue una de las principales consecuencias de la Revolución Industrial?</label>
+      <label><input type="radio" name="q2" value="Aumento del trabajo artesanal"> Aumento del trabajo artesanal</label>
+      <label><input type="radio" name="q2" value="Crecimiento de las ciudades y fábricas"> Crecimiento de las ciudades y fábricas</label>
+      <label><input type="radio" name="q2" value="Disminución del comercio"> Disminución del comercio</label>
+      <label><input type="radio" name="q2" value="Fin del uso de máquinas"> Fin del uso de máquinas</label>
+
+      <label><strong>3.</strong> ¿Qué invento fue clave durante este período?</label>
+      <label><input type="radio" name="q3" value="La imprenta"> La imprenta</label>
+      <label><input type="radio" name="q3" value="La máquina de vapor"> La máquina de vapor</label>
+      <label><input type="radio" name="q3" value="El telégrafo"> El telégrafo</label>
+      <label><input type="radio" name="q3" value="El avión"> El avión</label>
+
+      <h2>II. Imperialismo</h2>
+      <label><strong>4.</strong> ¿Qué buscaban principalmente las potencias imperialistas en África y Asia?</label>
+      <label><input type="radio" name="q4" value="Nuevas tierras para vivir"> Nuevas tierras para vivir</label>
+      <label><input type="radio" name="q4" value="Recursos naturales y mercados"> Recursos naturales y mercados</label>
+      <label><input type="radio" name="q4" value="Aliados políticos"> Aliados políticos</label>
+      <label><input type="radio" name="q4" value="Lugares para el turismo"> Lugares para el turismo</label>
+
+      <label><strong>5.</strong> ¿Qué países destacaron como potencias imperialistas en el siglo XIX?</label>
+      <label><input type="radio" name="q5" value="España y Portugal"> España y Portugal</label>
+      <label><input type="radio" name="q5" value="Inglaterra y Francia"> Inglaterra y Francia</label>
+      <label><input type="radio" name="q5" value="China y Japón"> China y Japón</label>
+      <label><input type="radio" name="q5" value="Italia y Grecia"> Italia y Grecia</label>
+
+      <label><strong>6.</strong> ¿Qué consecuencia tuvo el imperialismo en los pueblos colonizados?</label>
+      <label><input type="radio" name="q6" value="Mejora total de su economía"> Mejora total de su economía</label>
+      <label><input type="radio" name="q6" value="Pérdida de su cultura y recursos"> Pérdida de su cultura y recursos</label>
+      <label><input type="radio" name="q6" value="Independencia política inmediata"> Independencia política inmediata</label>
+      <label><input type="radio" name="q6" value="Ninguna"> Ninguna</label>
+
+      <h2>III. Primera Guerra Mundial</h2>
+      <label><strong>7.</strong> ¿En qué año comenzó la Primera Guerra Mundial?</label>
+      <label><input type="radio" name="q7" value="1814"> 1814</label>
+      <label><input type="radio" name="q7" value="1914"> 1914</label>
+      <label><input type="radio" name="q7" value="1939"> 1939</label>
+      <label><input type="radio" name="q7" value="1920"> 1920</label>
+
+      <label><strong>8.</strong> ¿Qué hecho desencadenó el conflicto?</label>
+      <label><input type="radio" name="q8" value="Asesinato del archiduque Francisco Fernando"> El asesinato del archiduque Francisco Fernando</label>
+      <label><input type="radio" name="q8" value="Crisis económica"> La crisis económica</label>
+      <label><input type="radio" name="q8" value="Invasión de Polonia"> La invasión de Polonia</label>
+      <label><input type="radio" name="q8" value="Tratado de Versalles"> La firma del Tratado de Versalles</label>
+
+      <label><strong>9.</strong> ¿Qué bandos se enfrentaron en la guerra?</label>
+      <label><input type="radio" name="q9" value="Aliados y Potencias Centrales"> Aliados y Potencias Centrales</label>
+      <label><input type="radio" name="q9" value="Estados Unidos y China"> Estados Unidos y China</label>
+      <label><input type="radio" name="q9" value="Inglaterra y España"> Inglaterra y España</label>
+      <label><input type="radio" name="q9" value="Roma y Cartago"> Roma y Cartago</label>
+
+      <label><strong>10.</strong> ¿Qué tratado puso fin a la guerra?</label>
+      <label><input type="radio" name="q10" value="Tratado de Versalles"> Tratado de Versalles</label>
+      <label><input type="radio" name="q10" value="Tratado de París"> Tratado de París</label>
+      <label><input type="radio" name="q10" value="Tratado de Tordesillas"> Tratado de Tordesillas</label>
+      <label><input type="radio" name="q10" value="Pacto de Varsovia"> Pacto de Varsovia</label>
+
+      <h2>Opinión personal</h2>
+      <label><strong>11.</strong> ¿Qué tema te resultó más interesante? ¿Por qué?</label>
+      <textarea name="q11" rows="3"></textarea>
+
+      <label><strong>12.</strong> ¿Crees que alguno de estos procesos todavía influye en el mundo actual? Explica.</label>
+      <textarea name="q12" rows="3"></textarea>
+
+      <button type="submit">Enviar encuesta</button>
+      <div class="confirmation" id="confirmacion">
+        ✅ ¡Gracias por completar la encuesta! Tus respuestas han sido registradas.
+      </div>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("encuestaForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      document.getElementById("confirmacion").style.display = "block";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      this.reset();
+    });
+  </script>
+</body>
+</html>
